@@ -1,0 +1,322 @@
+body
+{
+    background-color: black;
+    color: white;
+
+}
+.Welcome
+{
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+.logo
+{
+    position: relative;
+}
+.fitzone
+{
+text-align: right;
+letter-spacing: 3px;
+font-weight: bold;
+font-size: 40px;
+ position: absolute;
+    top: 25%;
+    left: 57%;
+    transform: translate(-50%, -50%);
+    font-style: italic;
+
+}
+.img1
+{
+    margin-left: 100px;
+    opacity: 0.6;
+}
+nav
+{
+    padding: 20px;
+    align-items: center;
+    display: flex;
+    
+}
+nav ul
+{
+    gap: 20px;
+    display: flex;
+    list-style: none;
+}
+nav a
+{
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    font-weight: bold;
+    background-color: #a5a5a54b;
+    padding: 10px 15px;
+    border-radius: 10px;
+    text-decoration: none;
+
+}
+nav a:hover
+{
+    color: rgb(130, 121, 255);
+}
+nav img
+{
+    width: 600px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-left: 100px;
+}
+.Hero
+{
+    height: 450px;
+    background-size: cover;
+    background-position: center;
+    
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.337),
+        rgba(0, 0, 0, 0.352)
+        ),
+        url('Images/backGroundimg.jpg');
+        
+
+}
+.hero-title
+{
+    text-align: center;
+
+}
+.Hero_content
+{
+    text-align: center;
+    margin-top: 150px;
+}
+.btn
+{
+    color: rgb(230, 230, 255);
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-size: 20px;
+    text-decoration: none;
+    background-color: rgba(0, 148, 37, 0.915);
+    font-weight: bold;
+}
+.btn1
+{
+    color: rgb(255, 255, 255);
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-size: 22px;
+    text-decoration: none;
+    background-color: rgba(0, 143, 33, 0.915);
+    font-weight: bold;
+}
+.btn2
+{
+    color: rgb(230, 230, 255);
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-size: 20px;
+    text-decoration: none;
+    background-color: rgba(34, 0, 255, 0.71);
+    font-weight: bold;
+}
+.btn3
+{
+    color: rgb(230, 230, 255);
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-size: 20px;
+    text-decoration: none;
+    background-color: rgba(200, 180, 0, 0.668);
+    font-weight: bold;
+}
+p
+{
+    font-size: 20px;
+}
+
+.discount
+{
+    color: rgb(0, 255, 13);
+    font-size: 24px;
+    font-weight: bold;
+}
+.Plans
+{
+    text-align: center;
+    background-image: url(Images/gymBakground2.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+
+}
+.Plans_container
+{
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 100px;
+    margin-right: 300px;
+}
+.Plan_card
+{
+    background-color: #111; 
+    padding: 20px;  
+    width: 250px;
+    border-radius: 10px;
+    font-size: 25px;
+    height: 245px;
+}
+.Plan_card1
+{
+    background-color: #07034b49;
+    padding: 20px;
+    width: 274px;
+    height: 300px;
+    border-radius: 10px;
+    font-size: 25px;
+        margin-bottom: 20px;
+}
+.Plan_card2
+{
+    background-color: #2f2300c1;
+    padding: 20px;
+    width: 275px;
+    border-radius: 10px;
+    height: 340px;
+    font-size: 25px;
+        margin-bottom: 20px;
+}
+.Deleted
+{
+    text-decoration: line-through;
+    color: red;
+    font-size: 18px;
+}
+.BasicPlan
+{
+    color: rgb(184, 184, 184);
+}
+.PremuimPlan
+{
+    color: rgb(19, 50, 255);
+}
+.ElitePlan
+{
+    color: #ffd000;
+}
+.Price
+{
+    font-weight: bold;
+    font-size: 24px;
+}
+.PlansText
+{
+    font-size: 42px;
+    font-weight: 800;
+    letter-spacing: 2px;
+
+}
+.TrainersHead
+{
+font-size: 42px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-align: center;
+    margin-top: 40px;
+}
+.Trainers
+{
+    background-image:
+    linear-gradient(
+        rgba(0, 0, 0, 0.337),
+        rgba(0, 0, 0, 0.352)
+        ),
+        url(Images/BackgroundImg3.png);
+    background-size: cover;
+    background-position: center;
+    height: 560px;
+}
+
+.Trainers_Container
+{
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    gap: 300px;
+}
+.Trainer_card
+{
+    background-color: #111;
+    border-radius: 10px;
+    width: 200px;
+    padding: 20px;
+    text-align: center;
+}
+.Trainer_img1
+{
+    width: 205px;
+    height: 280px;
+    margin-left: -7px;
+}
+.Trainer_img2
+{
+    width: 550px;
+    height: 300px;
+    margin-left: -175px;
+    margin-top: -10px;
+}
+.Trainer_img3
+{
+    width: 330px;
+    height: 265px;
+    margin-left: -50px;
+}
+.about_title
+{
+    font-size: 42px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-align: center;
+    margin-top: 20px;
+}
+.about
+{
+    background-color: #4949495c;
+    border-radius: 10px;
+}
+.about_content
+{
+    color: #a8a8a8;
+    line-height: 1.6;
+}
+.contact_head
+{
+    text-align: center;
+    font-size: 40px;
+    font-weight: bold;
+    margin-top: 20px;
+    letter-spacing: 2.5px;
+}
+.contact
+{
+    background-color: #3e3ee44b;
+    height: 365px;
+}
+.contact_form
+{
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    margin: auto;
+    gap: 10px;
+}
+.btn4
+{
+    color: rgb(255, 255, 255);
+    border-radius: 15px;
+    background-color: #2a1effc0;
+    margin-top: 20px;
+    height: 30px;
+}
